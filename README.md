@@ -1,5 +1,7 @@
 # FiberAnalytics
 
+*Component-aware UI analytics framework — auto-tagging, cookieless sessions, Parquet + DuckDB.*
+
 [![CI](https://github.com/galanteria01/fiber-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/galanteria01/fiber-analytics/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![npm version](https://img.shields.io/npm/v/@fiber-analytics/core)](https://www.npmjs.com/search?q=%40fiber-analytics)
